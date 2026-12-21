@@ -27,6 +27,9 @@
 - [Office coffee machines services for your workplace](https://local-business-guides.github.io/commercial-coffee-machines/office-coffee-machines-services/): Office coffee machines services help you choose equipment for your team and workspace. Compare options and request an Instant Quote.
 - [Choosing an office coffee machines company](https://local-business-guides.github.io/commercial-coffee-machines/office-coffee-machines-company/): An office coffee machines company can help you compare workplace machine styles. Review the options and request an Instant Quote for your team.
 
+## Newsroom
+- [Workplaces Get New Ways to Compare Office Coffee Machines](https://local-business-guides.github.io/commercial-coffee-machines/news/2026-12-21-workplaces-get-new-ways-to-compare-office-coffee/): Commercial Coffee Machines has released an Office Coffee Machines guide, a podcast episode and a SoundCloud audio version for workplaces reviewing coffee option (2026-12-21)
+
 ## Pages
 - [Office Coffee Machines](https://local-business-guides.github.io/commercial-coffee-machines/): Find coffee equipment for your workplace, from tabletop machines to traditional espresso setups. Call +44-1792-389705.
 - [About Commercial Coffee Machines](https://local-business-guides.github.io/commercial-coffee-machines/about/): About Commercial Coffee Machines.
@@ -34,4 +37,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/commercial-coffee-machines/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/commercial-coffee-machines/news/rss.xml)
 - [Main resource site](https://commercial-coffee-machines-us.localwebsites.chatgpt.site/?utm_source=chatgpt.com)
