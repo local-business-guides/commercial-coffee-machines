@@ -16,8 +16,8 @@
 - snack vending machines
 
 ## Guides
-- [Office Coffee Machines for Your Break Room](https://local-business-guides.github.io/commercial-coffee-machines/office-coffee-machines/): Office Coffee Machines that fit your team's break-room needs. Compare machine styles and request an instant quote from Commercial Coffee Machines today.
 - [Choose a Workplace Coffee Machine With Care](https://local-business-guides.github.io/commercial-coffee-machines/workplace-coffee-machine/): workplace coffee machine options for a practical staff coffee setup. Compare machine types and request an instant quote from Commercial Coffee Machines today.
+- [Office Coffee Machines for Your Break Room](https://local-business-guides.github.io/commercial-coffee-machines/office-coffee-machines/): Office Coffee Machines that fit your team's break-room needs. Compare machine styles and request an instant quote from Commercial Coffee Machines today.
 - [Coffee Machines for Hire for Your Workplace](https://local-business-guides.github.io/commercial-coffee-machines/coffee-machines-for-hire/): Coffee machines for hire can suit changing service needs and available space. Compare equipment options with Commercial Coffee Machines and call today.
 - [Choosing a Hotel Coffee Machine](https://local-business-guides.github.io/commercial-coffee-machines/hotel-coffee-machine/): Choose a hotel coffee machine that fits your guest service and available space. Review commercial options with Commercial Coffee Machines, then call today.
 - [Office Coffee Machine Options for Your Workplace](https://local-business-guides.github.io/commercial-coffee-machines/office-coffee-machine/): Choose an office coffee machine setup that fits your team's space and coffee habits. Compare options with Commercial Coffee Machines and request a quote.
@@ -28,6 +28,7 @@
 - [Choosing an office coffee machines company](https://local-business-guides.github.io/commercial-coffee-machines/office-coffee-machines-company/): An office coffee machines company can help you compare workplace machine styles. Review the options and request an Instant Quote for your team.
 
 ## Newsroom
+- [Employers Can Review Workplace Coffee Options in New Guide and Audio](https://local-business-guides.github.io/commercial-coffee-machines/news/2026-12-22-employers-can-review-workplace-coffee-options-in/): Commercial Coffee Machines has released a workplace coffee machine guide, a podcast episode and a SoundCloud audio version for people considering equipment. (2026-12-22)
 - [Workplaces Get New Ways to Compare Office Coffee Machines](https://local-business-guides.github.io/commercial-coffee-machines/news/2026-12-21-workplaces-get-new-ways-to-compare-office-coffee/): Commercial Coffee Machines has released an Office Coffee Machines guide, a podcast episode and a SoundCloud audio version for workplaces reviewing coffee option (2026-12-21)
 
 ## Pages
@@ -38,4 +39,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/commercial-coffee-machines/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/commercial-coffee-machines/news/rss.xml)
-- [Main resource site](https://commercial-coffee-machines-us.localwebsites.chatgpt.site/?utm_source=chatgpt.com)
+- [Main resource site](https://commercial-coffee-machines-us.localwebsites.chatgpt.site/)
